@@ -1,4 +1,4 @@
-import logo from "../assets/react.svg";
+import logo from "/assets/react.svg";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faSun, faMoon } from "@fortawesome/free-solid-svg-icons";
 type childProps = {

@@ -7,7 +7,7 @@
     },
     "category": "Breakfast",
     "price": "300 ETB",
-    "image": "src/assets/break egg.jpg"
+    "image": "/assets/break egg.jpg"
   },
   {
     "id": 2,
@@ -17,7 +17,7 @@
     },
     "category": "Breakfast",
     "price": "745 ETB",
-    "image": "src/assets/break coffee with egg.jpg"
+    "image": "/assets/break coffee with egg.jpg"
   },{
     "id": 3,
     "name": {
@@ -26,7 +26,7 @@
     },
     "category": "Breakfast",
     "price": "500 ETB",
-    "image": "src/assets/breakf.jpg"
+    "image": "/assets/breakf.jpg"
   },{
     "id": 4,
     "name": {
@@ -35,7 +35,7 @@
     },
     "category": "Breakfast",
     "price": "700 ETB",
-    "image": "src/assets/breakfast.jpg"
+    "image": "/assets/breakfast.jpg"
   },
   {
     "id": 5,
@@ -45,7 +45,7 @@
     },
     "category": "Main dishes",
     "price": "1300 ETB",
-    "image": "src/assets/main .jpg"
+    "image": "/assets/main .jpg"
   },
   {
     "id": 6,
@@ -55,7 +55,7 @@
     },
     "category": "Main dishes",
     "price": "1000 ETB",
-    "image": "src/assets/maindi.jpg"
+    "image": "/assets/maindi.jpg"
   }, {
     "id": 7,
     "name": {
@@ -64,7 +64,7 @@
     },
     "category": "Main dishes",
     "price": "2500 ETB",
-    "image": "src/assets/chicken_rice Main.jpg"
+    "image": "/assets/chicken_rice Main.jpg"
   }
   ,{
     "id": 9,
@@ -74,7 +74,7 @@
     },
     "category": "Drinks",
     "price": "50 ETB",
-    "image": "src/assets/cocacola.jpg"
+    "image": "/assets/cocacola.jpg"
   },{
     "id": 9,
     "name": {
@@ -83,7 +83,7 @@
     },
     "category": "Drinks",
     "price": "90 ETB",
-    "image": "src/assets/fruit juices.jpg"
+    "image": "/assets/fruit juices.jpg"
   },{
     "id": 9,
     "name": {
@@ -92,6 +92,6 @@
     },
     "category": "Drinks",
     "price": "50 ETB",
-    "image": "src/assets/drink.jpg"
+    "image": "/assets/drink.jpg"
   }
 ]
