@@ -1,0 +1,97 @@
+[
+  {
+    "id": 1,
+    "name": {
+        "en":"Egg with Bread",
+        "amh":"እንቁላል ከዳቦ ጋር"
+    },
+    "category": "Breakfast",
+    "price": "300 ETB",
+    "image": "src/assets/break egg.jpg"
+  },
+  {
+    "id": 2,
+    "name": {
+        "en":"Coffee,Egg and bread",
+        "amh":"ቡና፣ እንቁላል እና ዳቦ"
+    },
+    "category": "Breakfast",
+    "price": "745 ETB",
+    "image": "src/assets/break coffee with egg.jpg"
+  },{
+    "id": 3,
+    "name": {
+        "en":"morning snacks",
+        "amh":"የጠዋት ቀለል ያሉ ምግቦች"
+    },
+    "category": "Breakfast",
+    "price": "500 ETB",
+    "image": "src/assets/breakf.jpg"
+  },{
+    "id": 4,
+    "name": {
+        "en":"boild egg",
+        "amh":"የተቀቀለ እንቁላል"
+    },
+    "category": "Breakfast",
+    "price": "700 ETB",
+    "image": "src/assets/breakfast.jpg"
+  },
+  {
+    "id": 5,
+    "name": {
+        "en":"sweet pancake",
+        "amh": "ጣፋጭ ፓንኬክ"
+    },
+    "category": "Main dishes",
+    "price": "1300 ETB",
+    "image": "src/assets/main .jpg"
+  },
+  {
+    "id": 6,
+    "name": {
+        "en":"main dishes",
+        "amh": "ዋና ምግቦች"
+    },
+    "category": "Main dishes",
+    "price": "1000 ETB",
+    "image": "src/assets/maindi.jpg"
+  }, {
+    "id": 7,
+    "name": {
+        "en":"Chicken rice",
+        "amh": "የዶሮ ሩዝ"
+    },
+    "category": "Main dishes",
+    "price": "2500 ETB",
+    "image": "src/assets/chicken_rice Main.jpg"
+  }
+  ,{
+    "id": 9,
+    "name": {
+        "en":"Coca Cola",
+        "amh": "ኮካ ኮላ"
+    },
+    "category": "Drinks",
+    "price": "50 ETB",
+    "image": "src/assets/cocacola.jpg"
+  },{
+    "id": 9,
+    "name": {
+        "en":"Fruit juices",
+        "amh": "የፍራፍሬ ጭማቂዎች"
+    },
+    "category": "Drinks",
+    "price": "90 ETB",
+    "image": "src/assets/fruit juices.jpg"
+  },{
+    "id": 9,
+    "name": {
+        "en":"beer",
+        "amh": "ቢራ"
+    },
+    "category": "Drinks",
+    "price": "50 ETB",
+    "image": "src/assets/drink.jpg"
+  }
+]
