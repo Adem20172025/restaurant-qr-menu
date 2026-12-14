@@ -13,7 +13,7 @@ type props = {
 export function Home({ setActive, activeState, lang }: props) {
   return (
     <section className="p-2.5 pt-5">
-      <h1 className=" text-center text-5xl mx-6 font-semibold tracking-widest text-cyan-600">{lang === "en" ? "OUR MENU": "የእኛ ምናሌ"}</h1>
+      <h1 className=" text-center text-5xl mb-8 font-semibold tracking-widest text-cyan-600">{lang === "en" ? "OUR MENU": "የእኛ ምናሌ"}</h1>
       <img
         className="w-full rounded-xl max-h-50 lg:hidden"
         src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwe8YmXO8LpoInehMAuGaqCS-9_8gXPttb2lk8d136WQ&s=10"
