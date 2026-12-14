@@ -9,7 +9,7 @@ type childProps = {
 };
 export function Navbar({ toggleTheme, dark, setLang, lang }: childProps) {
   return (
-    <header className=" flex items-center justify-between px-4 py-8 h-15 relative border-b-2 border-b-black/20">
+    <header className=" flex items-center justify-between px-4 py-8 h-15 relative border-b-2 border-b-black/20 lg:px-13 lg:pt-10">
       <img src={logo} alt="my logo" />
 
       <nav className="flex gap-5 items-center">

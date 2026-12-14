@@ -7,7 +7,7 @@
     },
     "category": "Breakfast",
     "price": "300 ETB",
-    "image": "/assets/break egg.jpg"
+    "image": "/assets/break egg.webp"
   },
   {
     "id": 2,
@@ -17,7 +17,7 @@
     },
     "category": "Breakfast",
     "price": "745 ETB",
-    "image": "/assets/break coffee with egg.jpg"
+    "image": "/assets/break coffee with egg.webp"
   },{
     "id": 3,
     "name": {
@@ -26,7 +26,7 @@
     },
     "category": "Breakfast",
     "price": "500 ETB",
-    "image": "/assets/breakf.jpg"
+    "image": "/assets/breakf.webp"
   },{
     "id": 4,
     "name": {
@@ -35,7 +35,7 @@
     },
     "category": "Breakfast",
     "price": "700 ETB",
-    "image": "/assets/breakfast.jpg"
+    "image": "/assets/breakfast.webp"
   },
   {
     "id": 5,
@@ -45,7 +45,7 @@
     },
     "category": "Main dishes",
     "price": "1300 ETB",
-    "image": "/assets/main .jpg"
+    "image": "/assets/main.webp"
   },
   {
     "id": 6,
@@ -55,7 +55,7 @@
     },
     "category": "Main dishes",
     "price": "1000 ETB",
-    "image": "/assets/maindi.jpg"
+    "image": "/assets/maindi.webp"
   }, {
     "id": 7,
     "name": {
@@ -64,17 +64,17 @@
     },
     "category": "Main dishes",
     "price": "2500 ETB",
-    "image": "/assets/chicken_rice Main.jpg"
+    "image": "/assets/chicken_rice Main.webp"
   }
   ,{
-    "id": 9,
+    "id": 8,
     "name": {
         "en":"Coca Cola",
         "amh": "ኮካ ኮላ"
     },
     "category": "Drinks",
     "price": "50 ETB",
-    "image": "/assets/cocacola.jpg"
+    "image": "/assets/cocacola.webp"
   },{
     "id": 9,
     "name": {
@@ -83,15 +83,33 @@
     },
     "category": "Drinks",
     "price": "90 ETB",
-    "image": "/assets/fruit juices.jpg"
+    "image": "/assets/fruit juices.webp"
   },{
-    "id": 9,
+    "id": 10,
     "name": {
         "en":"beer",
         "amh": "ቢራ"
     },
     "category": "Drinks",
     "price": "50 ETB",
-    "image": "/assets/drink.jpg"
+    "image": "/assets/drink.webp"
+  },{
+    "id": 11,
+    "name": {
+        "en":"Carrot and lemonade",
+        "amh": "ካሮት እና ሎሚ ጭማቂ"
+    },
+    "category": "Drinks",
+    "price": "120 ETB",
+    "image": "/assets/carjuice.webp"
+  },{
+    "id": 12,
+    "name": {
+        "en":"Mango juice",
+        "amh": "የማንጎ ጭማቂ"
+    },
+    "category": "Drinks",
+    "price": "89 ETB",
+    "image": "/assets/manjuic.webp"
   }
 ]
