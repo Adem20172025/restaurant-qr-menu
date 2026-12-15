@@ -15,7 +15,7 @@ export function Cards({ activeState, lang }: prom) {
           className="flex flex-col gap-2 shadow-2xl rounded-xl p-2"
         >
           <img
-            className="w-full rounded-xl"
+            className="w-full rounded-xl min-h-40"
             src={food.image}
             alt="food img"
             loading="lazy"
